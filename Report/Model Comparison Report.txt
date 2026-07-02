@@ -1,0 +1,26 @@
+# Model Comparison Report 
+## Overview
+* Three models were implemented: Baseline CNN, Augmented CNN, and Transfer Learning (MobileNetV2).
+* All models were evaluated using accuracy, classification report, and confusion matrix.
+## Baseline CNN
+* The baseline CNN model achieved an accuracy of 62.5%.
+* The model performed well on training data but showed weaker performance on validation data.
+* It correctly classified bacterial leaf blight but struggled with brown spot and leaf smut.
+* The training and validation curves indicate overfitting.
+* This model lacks generalization due to the small dataset size.
+## CNN with Data Augmentation
+* The augmented CNN model also achieved an accuracy of 62.5%.
+* Data augmentation improved the model’s ability to generalize slightly.
+* The model handled variations in images better than the baseline CNN.
+* However, there was no significant improvement in overall accuracy.
+* This shows that augmentation alone is not sufficient for small datasets.
+## Transfer Learning (MobileNetV2)
+* The transfer learning model achieved the highest accuracy of 70.83%.
+* It showed better performance across all classes compared to CNN models.
+* The confusion matrix indicates fewer misclassifications.
+* The model generalized well on unseen data.
+* It effectively captured complex image features using pretrained weights.
+## Final Comparison
+* Baseline CNN showed overfitting and lower performance.
+* Augmented CNN improved generalization but not accuracy.
+* Transfer Learning provided the best accuracy and stability.
